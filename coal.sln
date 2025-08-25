@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "coal", "coal\coal.csproj", "{2F71989F-DBC4-4C58-A347-587DBEBDA120}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F71989F-DBC4-4C58-A347-587DBEBDA120}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F71989F-DBC4-4C58-A347-587DBEBDA120}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F71989F-DBC4-4C58-A347-587DBEBDA120}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F71989F-DBC4-4C58-A347-587DBEBDA120}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03B27B9F-EC37-489F-BCBB-6C2591CBDBB6}
+	EndGlobalSection
+EndGlobal
